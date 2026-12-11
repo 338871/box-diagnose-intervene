@@ -68,3 +68,12 @@ See `CITATION.cff`. If you use the tables, please cite the paper and the Zenodo 
 ## License
 
 MIT for the code; the derived tables are released under CC BY 4.0.
+
+## Experiments added after the first release
+
+* `src/finetune_remedy.py` — MedSAM decoder fine-tuned with jittered boxes (Section 5.14).
+  Baseline and fine-tuned per-box results in `results/remedy_baseline.csv` and `results/remedy_finetuned.csv`.
+  Needs the ISIC images and the MedSAM checkpoint; six epochs on one 2080 Ti.
+* `src/fusion_strict_split.py` — the dual-evidence fusion under a strictly image-disjoint split
+  (train on the tier boxes of images 1-500, score the detector boxes of images 501-1000):
+  feature detector 0.966, head 0.956, rank-average fusion 0.973 (w = 0.5) and 0.975 (w = 0.7) (Section 5.8).
