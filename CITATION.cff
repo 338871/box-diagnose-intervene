@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived tables, please cite the paper and the archived release."
+title: "Diagnose the box, then choose the intervention: box truncation is largely irrecoverable within the box interface, but detectable and partly avoidable"
+authors:
+  - family-names: Jiang
+    given-names: Lichang
+    affiliation: "East China University of Science and Technology"
+type: software
+license: MIT
+repository-code: "https://github.com/338871/box-diagnose-intervene"
+abstract: >-
+  Code and derived per-box tables for a study of how a bounding box constrains promptable medical
+  image segmentation: a per-sample ceiling D_oracle = 2 kappa / (1 + kappa), an exact split of the
+  box-induced loss into a geometric and a model term, measurements of the leak and recovery rates,
+  a detector for severe truncation, and a cost-aware selector over interventions.
+keywords:
+  - promptable segmentation
+  - bounding box
+  - MedSAM
+  - failure detection
+  - intervention

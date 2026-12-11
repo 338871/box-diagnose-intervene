@@ -1,0 +1,10 @@
+﻿numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+scipy>=1.11
+opencv-python>=4.9
+# only for the GPU probes that regenerate data/ from images:
+# torch>=2.1
+# transformers>=4.44
+# sam2 (official MedSAM2 package, for the MedSAM2 rows)
